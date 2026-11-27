@@ -26,6 +26,10 @@
 
 ## 二、英文故事　The House That Held a Life
 
+<audio controls>
+  <source src="./audio/Topic001_日常生活1_朗读.mp3" type="audio/mpeg">
+</audio>
+
 ### 1. The dwelling
 
 When Daniel turned forty, he went back to the house he had grown up in. His mother had died in spring, and the old **dwelling** had stood empty since. It was not much of a **residence** — a narrow brick box at the end of a quiet street — but it had been their **domicile** for thirty years, and he had promised himself he would not let it rot. He was an ordinary **civilian**, not a man of any consequence, but the place needed **maintenance** all the same.
