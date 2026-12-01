@@ -25,6 +25,10 @@
 
 ## 二、英文故事　The Weekend of Small Troubles
 
+<audio controls>
+  <source src="./Audio/Topic005_生活琐事_朗读.mp3" type="audio/mpeg">
+</audio>
+
 ### 1. A restless morning
 
 Mira woke after **a restless night**, her patience already **frayed** by a **purported** **rumor** that the **rental company** meant to tear up her **rental agreement**. She had hoped for **consecutive days** of quiet. Through the **ajar** window drifted the **stale** smell of the **drainage** ditch, and the **leaky** tap dripped without rhythm. "This **trifling** **nuisance** is **outrageously** inconvenient," she said, reaching for the **flashlight**. She **clicked** it on and **laboriously** examined a **patch** of damp on the ceiling. Next door a radio played a **festive** tune, which only deepened her wish for **seclusion** rather than this **entanglement** with small troubles. When the drain began to **overflow**, she knew the morning would **entail** more work than she had planned.
