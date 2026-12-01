@@ -24,6 +24,10 @@
 
 ## 二、英文故事　The Welcome Feast
 
+<audio controls>
+  <source src="./Audio/Topic004_人际交往_朗读.mp3" type="audio/mpeg">
+</audio>
+
 ### 1. The invitation
 
 The **community** had decided to hold a **celebration** for its new members — a **feast** meant to turn mere **acquaintances** into friends. Mara, who was **punctual** by habit, wrote the invitations herself. On each card she put the **addressee**'s name, a formal **salutation**, and the **letterhead** of the association. She checked the **directory** twice, because nothing is more **offensive** than a misspelled name, and she wanted a **definite answer** from everyone before the day. "A good **relationship** begins with respect," she said, "**irrespective of** your **status** or **stature**." She even phoned a local **celebrity** to ask him to come; his presence, she thought, would add **worth** to the evening. No **exaggeration**, no **boast** — just an honest **invitation**.
