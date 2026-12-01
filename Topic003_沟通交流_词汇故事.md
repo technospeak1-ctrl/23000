@@ -27,6 +27,10 @@
 
 ## 二、英文故事　The Shape of a Good Question
 
+<audio controls>
+  <source src="./Audio/Topic003_沟通交流_词汇故事.mp3" type="audio/mpeg">
+</audio>
+
 ### 1. The wires
 
 Iris was a **correspondent** for a small city newspaper, and her working day began with whatever arrived rather than whatever she went out to find. The **mailbox** outside her flat was always full: letters of complaint, a **postcard** from a reader up north, a **facsimile** from the agency, a **request** from the council. At her desk she checked the **browser**, traced the **cable** of her old **handset**, and pressed the **receiver** to her ear. **Communication**, she was learning, was mostly logistics — **correspondence** answered, **connections** kept, **contact** maintained, **coverage** filed before the deadline. An **acquaintance** at the agency had warned her that half of journalism was simply returning calls. Even her **accent**, a soft northern one, felt like part of the equipment. What she lacked was not the means to speak but the nerve.
