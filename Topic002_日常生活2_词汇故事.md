@@ -25,6 +25,10 @@
 
 ## 二、英文故事　Flat 5B
 
+<audio controls>
+  <source src="./Audio/Topic002_日常生活2_朗读.mp3" type="audio/mpeg">
+</audio>
+
 ### 1. The keys
 
 At twenty-nine, Nora left the house she had grown up in and rented a **tiny** flat on the fifth floor of a **residential** block. It was a long way from the **chateau** her friend Isabelle called home, but it was hers. The **janitor** handed over the keys without a word; the building's **resident** cats watched from the stairs. On her first morning the **alarm** she had set for work did not ring, the **buzzer** by the door was dead, and a bare **bulb** swung in the hallway. The **dial** on the second-hand oven would not turn at all. A cracked pipe the week before had caused a small **accident** — a flooded floor — which explained the **moisture** creeping up the bathroom wall, so she bought a **dehumidifier**. The **air conditioning** coughed; the **furnace** in the basement groaned. A narrow balcony served as an **adjunct** to the living room. The **lavatory** leaked, the **garbage** bin overflowed, and a basket of **underwear** waited by the door. She hung **curtains**, laid a **mat** on the floor, plumped the **cushion** on a second-hand sofa, and stacked her books. There was no time to **dillydally**. It was not yet **a comfortable home** — not remotely — but the **property** was hers, her only real **asset**, and she meant to make it one. She was not yet **accustomed to** living alone, and the silence felt like an accusation.
