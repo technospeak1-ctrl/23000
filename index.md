@@ -316,6 +316,9 @@ title: 终极 23000 单词 · 主题故事合集
 245. [Topic245_军事冲突_词汇故事.md](./Topic245_军事冲突_词汇故事.html)
 246. [Topic246_战争战场_词汇故事.md](./Topic246_战争战场_词汇故事.html)
 
+<iframe src="终极27000单词分类识记.html" width="100%" height="900"
+        style="border:0;border-radius:18px" title="单词识记练习"></iframe>
+
 ## ℹ️ 关于本站
 
 - 站点由 GitHub Pages + Jekyll 自动构建；源码链接统一写 `.md`，发布后浏览器会自动渲染为网页。
