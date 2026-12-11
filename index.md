@@ -8,7 +8,7 @@ title: 终极 23000 单词 · 主题故事合集
 > 本仓库为分场景主题英语词汇故事，每篇将单词嵌入短文语境，便于沉浸式记忆场景词汇。点击目录条目即可跳转阅读。
 
 **收录主题：共 246 篇**（Topic 001 – 246）
-<iframe src="终极23000单词分类识记 (1).html" width="100%" height="900"
+<iframe src="终极23000单词分类识记.html" width="100%" height="900"
         style="border:0;border-radius:18px" title="单词识记练习"></iframe>
 
 ## 📚 目录导航
